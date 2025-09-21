@@ -1,0 +1,119 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to right, #fdfcfb, #e2d1c3);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+  padding: 30px;
+}
+
+header h1 {
+    font-family: 'Merriweather', serif;
+    font-size: 2.5em;
+    margin: 0;
+    text-align: center;
+}
+
+header h2 {
+  font-weight: 400;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Content */
+.content {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: rgb(135, 146, 181);
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Headings inside content */
+.content h3 {
+  margin-top: 20px;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Lists */
+ol, ul {
+  margin: 10px 0 20px 40px;
+}
+
+ol li, ul li {
+  margin-bottom: 8px;
+}
+
+.btn_home {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.btn_home:hover {
+  background: #2980b9;
+}
+
+/* Image */
+.image-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.image-box img { 
+    width: 120px;   /* уменьшено до 120 пикселей */
+    height: auto;   /* сохраняем пропорции */
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Links & Button */
+.links {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.links a {
+  display: inline-block;
+  margin: 5px 10px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.links .btn {
+  background: #3498db;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.links .btn:hover {
+  background: #f7f8f9;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
